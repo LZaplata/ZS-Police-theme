@@ -67,7 +67,10 @@ class Plugin extends PluginBase
                 return;
             }
 
-            $widget->addSecondaryTabFields([
+            /**
+             * RainLab.Blog 2.x defines post fields as primary tabs
+             */
+            $widget->addTabFields([
                 "video" => [
                     "label"     => "Youtube embed kód",
                     "tab"       => "Video",
